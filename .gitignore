@@ -1,0 +1,20 @@
+# .gitignore
+# Files that should NOT be uploaded to GitHub
+
+# Supabase credentials — keep these secret!
+.streamlit/secrets.toml
+
+# Python virtual environment
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Old SQLite database (no longer used)
+courts.db
+
+# macOS system files
+.DS_Store
